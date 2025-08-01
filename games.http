@@ -1,0 +1,29 @@
+GET http://localhost:5091/games
+
+###
+GET http://localhost:5091/games/4
+
+###
+POST http://localhost:5091/games
+Content-Type: application/json
+
+{
+  "name": "Plants vs Zombee",
+  
+  "price": 89.99,
+  "releaseDate": "2009-02-19"
+}
+
+###
+PUT http://localhost:5091/games/4
+Content-Type: application/json
+
+{
+  "name": "Plants vs Zombee II ",
+  "genre": "Kids and Family",
+  "price": 9.99,
+  "releaseDate": "2009-02-19"
+}
+
+###
+DELETE http://localhost:5091/games/4
