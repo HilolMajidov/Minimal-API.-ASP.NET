@@ -1,29 +1,30 @@
 GET http://localhost:5091/games
 
 ###
-GET http://localhost:5091/games/4
+GET http://localhost:5091/games/1
 
 ###
 POST http://localhost:5091/games
 Content-Type: application/json
 
 {
-  "name": "Plants vs Zombee",
-  
-  "price": 89.99,
-  "releaseDate": "2009-02-19"
+  "name": "NFS Most wanted",
+  "genreId": "4",
+  "price": 19.99,
+  "releaseDate": "2005-02-19"
 }
-
+ 
+       
 ###
-PUT http://localhost:5091/games/4
+PUT http://localhost:5091/games/5
 Content-Type: application/json
 
 {
-  "name": "Plants vs Zombee II ",
-  "genre": "Kids and Family",
+  "name": "Plants vs Zombee II",
+  "genreId": "3",
   "price": 9.99,
   "releaseDate": "2009-02-19"
 }
 
 ###
-DELETE http://localhost:5091/games/4
+DELETE http://localhost:5091/games/6
